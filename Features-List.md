@@ -2,7 +2,7 @@
 
 NextHire is an application that helps users manage and track job applications. Here are the main features:
 
-## 1. New account creation, log in, log out, & guest/demo login
+## 1. Account Creation, Log In, Log Out, and Demo User
 * Users can sign up, log in, & log out
 * Users can use a demo log in to try the site
 * Logged in users are directed to the landing page
@@ -27,7 +27,7 @@ NextHire is an application that helps users manage and track job applications. H
 * Logged in users can view and download their cover letters easily from a separate page, or reuse those cover letters when creating new applications
 * Logged in users can update & delete cover letters
 
-## 6. Deadline calendar and reminders
+## 6. Deadline Calendar and Daily Reminders
 * Logged in users can see important, application-related dates (application deadlines, interview dates/times, follow-up dates, etc.) in a calendar. The calendar is automatically populated from their existing applications. 
 * Logged in users can also see reminders via a notifications button, which opens a dropdown containing important events happening that day.
 
