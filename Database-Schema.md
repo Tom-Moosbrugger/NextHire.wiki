@@ -1,1 +1,1 @@
-![NextHire Schema](https://github.com/user-attachments/assets/eefa8119-717c-4910-9ff2-3e7bc7598420)
+![NextHire Schema](https://github.com/user-attachments/assets/a7de7cb4-4b46-4188-a581-5b9c1f839e73)
